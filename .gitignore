@@ -7,6 +7,23 @@
 *.o
 *.obj
 
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+
+# IDE folders
+.vscode/
+.idea/
+
+# Build directories
+build/
+cmake-build-*/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
 # Precompiled Headers
 *.gch
 *.pch
